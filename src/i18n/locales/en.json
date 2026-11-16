@@ -1367,5 +1367,159 @@
     },
     "backHome": "Back to home",
     "trackRequest": "Track my application"
+  },
+  "campaign": {
+    "hero": {
+      "badge": "Call for projects — Africa",
+      "title": "Your project deserves funding.",
+      "subtitle": "Infrastructure and transport, energy and climate transition, agriculture and local processing: present your project in 2 minutes. Our advisors connect you with the right funders.",
+      "cta": "Present my project",
+      "reassurance": {
+        "free": "Free, no commitment",
+        "time": "2 minutes",
+        "noAccount": "No account needed"
+      }
+    },
+    "form": {
+      "stepOf": "Step {{step}} of {{total}}",
+      "back": "Back",
+      "projectType": {
+        "question": "Which sector is your project in?",
+        "options": {
+          "infrastructure": "Infrastructure and transport",
+          "energy": "Energy and climate transition",
+          "agriculture": "Agriculture and local processing"
+        }
+      },
+      "amount": {
+        "question": "How much funding are you looking for?",
+        "options": {
+          "under-50m": "Under 50 million FCFA",
+          "50m-500m": "50 to 500 million FCFA",
+          "500m-5b": "500 million to 5 billion FCFA",
+          "over-5b": "Over 5 billion FCFA"
+        }
+      },
+      "stage": {
+        "question": "What stage is your project at?",
+        "options": {
+          "idea": "Idea / study",
+          "launch": "Launching",
+          "active": "Already operating"
+        }
+      },
+      "contact": {
+        "question": "How can we reach you?",
+        "hint": "An advisor will call you back within 2 business days to discuss your project.",
+        "firstName": "First name",
+        "email": "Email",
+        "phone": "Phone",
+        "message": "Your project in a few words",
+        "messagePlaceholder": "E.g. cassava processing unit in Bouaké, need equipment and working capital…",
+        "consentPrefix": "I agree to be contacted about my project and I have read the",
+        "consentLink": "privacy policy",
+        "lastName": "Last name",
+        "country": "Country",
+        "countryPlaceholder": "Select your country",
+        "countryGroups": {
+          "uemoa": "West Africa (WAEMU)",
+          "cemac": "Central Africa (CEMAC)",
+          "africa": "Other African countries",
+          "diaspora": "Diaspora"
+        },
+        "emailConfirm": "Confirm your email",
+        "phoneConfirm": "Confirm your phone"
+      },
+      "submit": "Send my project",
+      "sending": "Sending…",
+      "errors": {
+        "firstName": "Please enter your first name",
+        "email": "Invalid email address",
+        "phone": "Invalid phone number (without country code)",
+        "message": "1,000 characters maximum",
+        "consent": "Please agree to be contacted",
+        "submit": "Your project could not be sent. Please try again in a moment.",
+        "lastName": "Please enter your last name",
+        "country": "Please select your country",
+        "emailMismatch": "The two email addresses do not match",
+        "phoneMismatch": "The two phone numbers do not match",
+        "tooMany": "Too many requests sent. Please try again in a few minutes.",
+        "name": "Letters only (accents, hyphens and apostrophes allowed)",
+        "messageSpam": "No HTML code and 2 links maximum",
+        "messageRequired": "Describe your project in at least {{count}} characters"
+      },
+      "success": {
+        "title": "Thank you {{name}}, project received!",
+        "desc": "An advisor is reviewing your request and will contact you within 2 business days."
+      }
+    },
+    "benefits": {
+      "title": "Why choose Fundia Invest?",
+      "subtitle": "We support project owners from the first pitch all the way to funding.",
+      "items": {
+        "network": {
+          "title": "A network of funders",
+          "desc": "Banks, private investors and specialist partners depending on your sector."
+        },
+        "fast": {
+          "title": "A quick answer",
+          "desc": "First conversation within 2 business days of your request."
+        },
+        "free": {
+          "title": "Free to get started",
+          "desc": "Presenting your project and having it reviewed is free and without commitment."
+        },
+        "support": {
+          "title": "Human support",
+          "desc": "A dedicated advisor helps you structure your application."
+        }
+      }
+    },
+    "how": {
+      "title": "How does it work?",
+      "steps": {
+        "present": {
+          "title": "You present your project",
+          "desc": "A few clicks to describe your needs, no paperwork to prepare."
+        },
+        "call": {
+          "title": "An advisor calls you back",
+          "desc": "We discuss your project, your needs and your timeline."
+        },
+        "match": {
+          "title": "We point you in the right direction",
+          "desc": "Towards the solutions and funders best suited to your profile."
+        }
+      }
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "items": {
+        "cost": {
+          "q": "Is it paid?",
+          "a": "No. Presenting your project and talking with an advisor is free and without commitment."
+        },
+        "commitment": {
+          "q": "Am I committing to anything by sending this form?",
+          "a": "No. This form is only used to get back to you. No credit application is filed at this stage."
+        },
+        "eligible": {
+          "q": "Which projects are eligible?",
+          "a": "Infrastructure and transport, energy and climate transition, and agriculture and local processing projects, at any stage."
+        },
+        "delay": {
+          "q": "How soon will I be contacted?",
+          "a": "An advisor usually gets back to you within 2 business days."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Ready to move your project forward?",
+      "subtitle": "2 minutes is all it takes to hear back from an advisor."
+    },
+    "footer": {
+      "legal": "Legal notice",
+      "privacy": "Privacy"
+    }
   }
 }

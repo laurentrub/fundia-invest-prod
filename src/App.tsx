@@ -12,6 +12,7 @@ import PersonalLoan from "./pages/PersonalLoan";
 import AutoLoan from "./pages/AutoLoan";
 import ApplyPage from "./pages/ApplyPage";
 import ProjectFinancing from "./pages/ProjectFinancing";
+import ProjectLeadCampaign from "./pages/ProjectLeadCampaign";
 import ResourcesHub from "./pages/resources/ResourcesHub";
 import Glossary from "./pages/resources/Glossary";
 import FAQ from "./pages/resources/FAQ";
@@ -75,6 +76,7 @@ const App = () => (
             <Route path="/network/explore/:id" element={<NetworkFunderProfile />} />
             <Route path="/apply" element={<ApplyPage />} />
             <Route path="/project-financing" element={<ProjectFinancing />} />
+            <Route path="/porteurs-de-projet" element={<ProjectLeadCampaign />} />
             <Route path="/apply/confirmation" element={<ApplyConfirmation />} />
             
             {/* Admin routes */}

@@ -1976,5 +1976,159 @@
       "activeSubtitle": "Votre accès au réseau est actif.",
       "exploreCta": "Explorer le réseau"
     }
+  },
+  "campaign": {
+    "hero": {
+      "badge": "Appel à projets — Afrique",
+      "title": "Votre projet mérite d'être financé.",
+      "subtitle": "Infrastructures et transports, énergie et transition climatique, agriculture et transformation locale : présentez votre projet en 2 minutes. Nos conseillers vous mettent en relation avec les financeurs adaptés.",
+      "cta": "Présenter mon projet",
+      "reassurance": {
+        "free": "Gratuit et sans engagement",
+        "time": "2 minutes",
+        "noAccount": "Sans création de compte"
+      }
+    },
+    "form": {
+      "stepOf": "Étape {{step}} sur {{total}}",
+      "back": "Retour",
+      "projectType": {
+        "question": "Dans quel secteur est votre projet ?",
+        "options": {
+          "infrastructure": "Infrastructures et transports",
+          "energy": "Énergie et transition climatique",
+          "agriculture": "Agriculture et transformation locale"
+        }
+      },
+      "amount": {
+        "question": "Quel montant recherchez-vous ?",
+        "options": {
+          "under-50m": "Moins de 50 millions FCFA",
+          "50m-500m": "50 à 500 millions FCFA",
+          "500m-5b": "500 millions à 5 milliards FCFA",
+          "over-5b": "Plus de 5 milliards FCFA"
+        }
+      },
+      "stage": {
+        "question": "Où en est votre projet ?",
+        "options": {
+          "idea": "Idée / étude",
+          "launch": "En cours de lancement",
+          "active": "Déjà en activité"
+        }
+      },
+      "contact": {
+        "question": "Comment vous recontacter ?",
+        "hint": "Un conseiller vous rappelle sous 48 h ouvrées pour échanger sur votre projet.",
+        "firstName": "Prénom",
+        "email": "Email",
+        "phone": "Téléphone",
+        "message": "Votre projet en quelques mots",
+        "messagePlaceholder": "Ex. : unité de transformation de manioc à Bouaké, besoin d'équipements et de fonds de roulement…",
+        "consentPrefix": "J'accepte d'être recontacté au sujet de mon projet et j'ai lu la",
+        "consentLink": "politique de confidentialité",
+        "lastName": "Nom",
+        "country": "Pays",
+        "countryPlaceholder": "Sélectionnez votre pays",
+        "countryGroups": {
+          "uemoa": "Afrique de l'Ouest (UEMOA)",
+          "cemac": "Afrique centrale (CEMAC)",
+          "africa": "Autres pays d'Afrique",
+          "diaspora": "Diaspora"
+        },
+        "emailConfirm": "Confirmez votre email",
+        "phoneConfirm": "Confirmez votre téléphone"
+      },
+      "submit": "Envoyer mon projet",
+      "sending": "Envoi en cours…",
+      "errors": {
+        "firstName": "Indiquez votre prénom",
+        "email": "Adresse email invalide",
+        "phone": "Numéro de téléphone invalide (sans l'indicatif)",
+        "message": "1 000 caractères maximum",
+        "consent": "Merci d'accepter d'être recontacté",
+        "submit": "Votre projet n'a pas pu être envoyé. Réessayez dans un instant.",
+        "lastName": "Indiquez votre nom",
+        "country": "Sélectionnez votre pays",
+        "emailMismatch": "Les deux adresses email ne correspondent pas",
+        "phoneMismatch": "Les deux numéros ne correspondent pas",
+        "tooMany": "Trop de demandes envoyées. Réessayez dans quelques minutes.",
+        "name": "Lettres uniquement (accents, tirets et apostrophes acceptés)",
+        "messageSpam": "Pas de code HTML et 2 liens maximum",
+        "messageRequired": "Décrivez votre projet en {{count}} caractères minimum"
+      },
+      "success": {
+        "title": "Merci {{name}}, projet reçu !",
+        "desc": "Un conseiller étudie votre demande et vous recontacte sous 48 h ouvrées."
+      }
+    },
+    "benefits": {
+      "title": "Pourquoi passer par Fundia Invest ?",
+      "subtitle": "Nous accompagnons les porteurs de projet de la première présentation jusqu'au financement.",
+      "items": {
+        "network": {
+          "title": "Un réseau de financeurs",
+          "desc": "Banques, investisseurs privés et partenaires spécialisés selon votre secteur."
+        },
+        "fast": {
+          "title": "Une réponse rapide",
+          "desc": "Premier échange sous 48 h ouvrées après votre demande."
+        },
+        "free": {
+          "title": "Sans frais pour démarrer",
+          "desc": "La présentation et l'étude de votre projet sont gratuites et sans engagement."
+        },
+        "support": {
+          "title": "Un accompagnement humain",
+          "desc": "Un conseiller dédié vous aide à structurer votre dossier."
+        }
+      }
+    },
+    "how": {
+      "title": "Comment ça marche ?",
+      "steps": {
+        "present": {
+          "title": "Vous présentez votre projet",
+          "desc": "Quelques clics pour décrire votre besoin, sans dossier à préparer."
+        },
+        "call": {
+          "title": "Un conseiller vous rappelle",
+          "desc": "Nous échangeons sur votre projet, vos besoins et votre calendrier."
+        },
+        "match": {
+          "title": "Nous vous orientons",
+          "desc": "Vers les solutions et les financeurs les plus adaptés à votre profil."
+        }
+      }
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": {
+        "cost": {
+          "q": "Est-ce payant ?",
+          "a": "Non. Présenter votre projet et échanger avec un conseiller est gratuit et sans engagement."
+        },
+        "commitment": {
+          "q": "Est-ce que je m'engage en envoyant ce formulaire ?",
+          "a": "Non. Ce formulaire sert uniquement à être recontacté. Aucune demande de crédit n'est déposée à ce stade."
+        },
+        "eligible": {
+          "q": "Quels projets sont concernés ?",
+          "a": "Les projets d'infrastructures et de transports, d'énergie et de transition climatique, et d'agriculture et de transformation locale, quel que soit leur stade d'avancement."
+        },
+        "delay": {
+          "q": "Sous quel délai suis-je recontacté ?",
+          "a": "Un conseiller vous recontacte en général sous 48 h ouvrées."
+        }
+      }
+    },
+    "finalCta": {
+      "title": "Prêt à faire avancer votre projet ?",
+      "subtitle": "2 minutes suffisent pour être recontacté par un conseiller."
+    },
+    "footer": {
+      "legal": "Mentions légales",
+      "privacy": "Confidentialité"
+    }
   }
 }
