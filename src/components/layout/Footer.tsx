@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import { openCookiePreferences } from "@/lib/cookieConsent";
 import { MapPin, Clock } from "lucide-react";
 
 const Footer = () => {
@@ -91,6 +92,15 @@ const Footer = () => {
                 <Link to="/mentions-legales" className="text-primary-foreground/80 hover:text-primary-foreground transition-colors">
                   Mentions Légales
                 </Link>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  onClick={openCookiePreferences}
+                  className="text-primary-foreground/80 hover:text-primary-foreground transition-colors"
+                >
+                  {t('cookies.manage')}
+                </button>
               </li>
               {/* Temporairement caché - Ne pas supprimer
               <li>

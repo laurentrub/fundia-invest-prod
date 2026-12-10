@@ -2130,5 +2130,13 @@
       "legal": "Mentions légales",
       "privacy": "Confidentialité"
     }
+  },
+  "cookies": {
+    "title": "Vos choix en matière de cookies",
+    "text": "Avec votre accord, nous utilisons des cookies de mesure publicitaire (pixel Meta) pour mesurer l'efficacité de nos publicités. Vous pouvez accepter ou refuser ; le site fonctionne de la même façon dans les deux cas, et vous pouvez changer d'avis à tout moment via « Gestion des cookies » en bas de page.",
+    "learnMore": "Politique de confidentialité",
+    "accept": "Tout accepter",
+    "refuse": "Tout refuser",
+    "manage": "Gestion des cookies"
   }
 }

@@ -5,6 +5,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { ScrollToTop } from "./components/ScrollToTop";
 import { MetaPixelPageView } from "./components/MetaPixelPageView";
+import { CookieConsentBanner } from "./components/CookieConsentBanner";
 import { AuthProvider } from "@/hooks/useAuth";
 import ErrorBoundary from "./components/ErrorBoundary";
 import DynamicHead from "./components/DynamicHead";
@@ -64,6 +65,7 @@ const App = () => (
           <DynamicHead />
           <ScrollToTop />
           <MetaPixelPageView />
+          <CookieConsentBanner />
           <Routes>
             <Route path="/" element={<Index />} />
             <Route path="/personal-loan" element={<PersonalLoan />} />

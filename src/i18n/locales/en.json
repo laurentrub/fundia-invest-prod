@@ -1521,5 +1521,13 @@
       "legal": "Legal notice",
       "privacy": "Privacy"
     }
+  },
+  "cookies": {
+    "title": "Your cookie choices",
+    "text": "With your consent, we use advertising measurement cookies (Meta pixel) to measure how well our ads perform. You can accept or refuse; the site works the same either way, and you can change your mind at any time via \"Cookie settings\" at the bottom of the page.",
+    "learnMore": "Privacy policy",
+    "accept": "Accept all",
+    "refuse": "Refuse all",
+    "manage": "Cookie settings"
   }
 }

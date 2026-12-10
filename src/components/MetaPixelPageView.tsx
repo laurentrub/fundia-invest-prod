@@ -1,16 +1,11 @@
 import { useEffect, useRef } from "react";
 import { useLocation } from "react-router-dom";
-
-declare global {
-  interface Window {
-    fbq?: (...args: unknown[]) => void;
-  }
-}
+import { isMetaPixelLoaded } from "@/lib/cookieConsent";
 
 /**
- * Le code de base du pixel Meta (index.html) n'envoie un PageView qu'au
- * chargement initial. Comme le site est une SPA, on en envoie un à chaque
- * changement de route ensuite.
+ * Le site est une SPA : le pixel n'envoie un PageView qu'à son chargement.
+ * On en envoie un à chaque changement de route ensuite — uniquement si le
+ * visiteur a accepté les cookies (pixel chargé).
  */
 export const MetaPixelPageView = () => {
   const { pathname } = useLocation();
@@ -18,10 +13,10 @@ export const MetaPixelPageView = () => {
 
   useEffect(() => {
     if (isFirst.current) {
-      isFirst.current = false; // déjà compté par index.html
+      isFirst.current = false; // compté au chargement du pixel
       return;
     }
-    window.fbq?.("track", "PageView");
+    if (isMetaPixelLoaded()) window.fbq?.("track", "PageView");
   }, [pathname]);
 
   return null;
