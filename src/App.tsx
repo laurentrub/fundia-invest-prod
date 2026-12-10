@@ -4,6 +4,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { ScrollToTop } from "./components/ScrollToTop";
+import { MetaPixelPageView } from "./components/MetaPixelPageView";
 import { AuthProvider } from "@/hooks/useAuth";
 import ErrorBoundary from "./components/ErrorBoundary";
 import DynamicHead from "./components/DynamicHead";
@@ -62,6 +63,7 @@ const App = () => (
         <AuthProvider>
           <DynamicHead />
           <ScrollToTop />
+          <MetaPixelPageView />
           <Routes>
             <Route path="/" element={<Index />} />
             <Route path="/personal-loan" element={<PersonalLoan />} />
