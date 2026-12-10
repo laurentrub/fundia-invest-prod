@@ -1,6 +1,7 @@
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { Card } from "@/components/ui/card";
+import { openCookiePreferences } from "@/lib/cookieConsent";
 
 const Privacy = () => {
   return (
@@ -61,6 +62,7 @@ const Privacy = () => {
               <ul className="list-disc pl-6 space-y-2 text-foreground mb-6">
                 <li><strong>Partenaires financiers :</strong> Lorsque vous acceptez une offre de crédit, nous partageons vos informations avec l'établissement prêteur</li>
                 <li><strong>Prestataires de services :</strong> Pour l'hébergement, l'analyse de données, la vérification d'identité et la prévention de la fraude</li>
+                <li><strong>Meta Platforms Ireland Limited :</strong> Uniquement si vous avez accepté les cookies de mesure publicitaire (voir section 7)</li>
                 <li><strong>Autorités légales :</strong> Si requis par la loi ou pour protéger nos droits</li>
               </ul>
               <p className="text-foreground leading-relaxed mb-6">
@@ -93,10 +95,51 @@ const Privacy = () => {
               </p>
 
               <h2 className="text-2xl font-bold text-foreground mb-4">7. Cookies et technologies similaires</h2>
+              <p className="text-foreground leading-relaxed mb-4">
+                Lors de votre visite, des informations peuvent être lues ou enregistrées sur votre appareil
+                (cookies, stockage local du navigateur). Nous distinguons deux catégories.
+              </p>
+
+              <h3 className="text-xl font-semibold text-foreground mb-3">7.1 Traceurs strictement nécessaires (sans consentement)</h3>
+              <p className="text-foreground leading-relaxed mb-3">
+                Ces traceurs sont indispensables au fonctionnement du site et ne peuvent pas être désactivés :
+              </p>
+              <ul className="list-disc pl-6 space-y-2 text-foreground mb-6">
+                <li><strong>Session de connexion :</strong> maintient votre connexion à votre espace client (jusqu'à la déconnexion)</li>
+                <li><strong>Langue :</strong> mémorise la langue d'affichage choisie</li>
+                <li><strong>Choix en matière de cookies :</strong> mémorise votre acceptation ou votre refus pendant 6 mois</li>
+              </ul>
+
+              <h3 className="text-xl font-semibold text-foreground mb-3">7.2 Mesure publicitaire — pixel Meta (avec votre consentement)</h3>
+              <p className="text-foreground leading-relaxed mb-3">
+                Uniquement si vous cliquez sur « Tout accepter », nous chargeons le pixel Meta, un outil fourni par
+                <strong> Meta Platforms Ireland Limited</strong> (Facebook, Instagram). Il nous permet de mesurer
+                l'efficacité de nos publicités diffusées sur ces réseaux, par exemple de savoir combien de visiteurs
+                arrivent sur notre site après avoir vu une annonce.
+              </p>
+              <ul className="list-disc pl-6 space-y-2 text-foreground mb-4">
+                <li><strong>Données transmises à Meta :</strong> pages consultées, adresse IP, informations techniques sur votre navigateur et votre appareil, identifiants de cookies (notamment <code>_fbp</code>)</li>
+                <li><strong>Durée de vie du cookie :</strong> 90 jours au maximum</li>
+                <li><strong>Base légale :</strong> votre consentement (article 6.1.a du RGPD)</li>
+                <li><strong>Responsabilité :</strong> pour la collecte et la transmission de ces données, nous agissons en tant que responsables conjoints avec Meta ; Meta est seul responsable de l'utilisation qu'il en fait ensuite, décrite dans sa <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-medium">politique de confidentialité</a></li>
+              </ul>
+              <p className="text-foreground leading-relaxed mb-4">
+                Si vous refusez, le pixel Meta n'est jamais chargé et aucune donnée n'est transmise à Meta.
+                Le site fonctionne exactement de la même manière, que vous acceptiez ou refusiez.
+              </p>
+
+              <h3 className="text-xl font-semibold text-foreground mb-3">7.3 Modifier votre choix</h3>
               <p className="text-foreground leading-relaxed mb-6">
-                Nous utilisons des cookies et des technologies similaires pour améliorer votre expérience, analyser 
-                le trafic et personnaliser le contenu. Vous pouvez configurer votre navigateur pour refuser les 
-                cookies, mais cela peut affecter certaines fonctionnalités de notre site.
+                Vous pouvez changer d'avis à tout moment en cliquant sur{" "}
+                <button
+                  type="button"
+                  onClick={openCookiePreferences}
+                  className="text-primary hover:underline font-medium"
+                >
+                  Gestion des cookies
+                </button>{" "}
+                (lien également présent en bas de chaque page). Votre choix est conservé 6 mois, après quoi il vous
+                sera demandé à nouveau. Vous pouvez aussi supprimer les cookies depuis les réglages de votre navigateur.
               </p>
 
               <h2 className="text-2xl font-bold text-foreground mb-4">8. Conservation des données</h2>
@@ -111,6 +154,12 @@ const Privacy = () => {
                 Vos données sont principalement stockées et traitées au sein de l'Union Européenne. Si nous devons 
                 transférer vos données en dehors de l'UE, nous nous assurons que des garanties appropriées sont en 
                 place conformément au RGPD.
+              </p>
+              <p className="text-foreground leading-relaxed mb-6">
+                Les données collectées par le pixel Meta, si vous l'avez accepté, peuvent être transférées aux
+                États-Unis vers Meta Platforms, Inc. Ce transfert est encadré par le cadre de protection des données
+                UE–États-Unis (Data Privacy Framework), auquel Meta Platforms, Inc. a adhéré, et par les clauses
+                contractuelles types de la Commission européenne.
               </p>
 
               <h2 className="text-2xl font-bold text-foreground mb-4">10. Modifications de cette politique</h2>
