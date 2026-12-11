@@ -38,6 +38,7 @@ import {
   Zap,
   type LucideIcon,
 } from "lucide-react";
+import { trackMetaEvent } from "@/lib/cookieConsent";
 
 type Choice = { value: string; icon?: LucideIcon };
 
@@ -213,6 +214,7 @@ const ProjectLeadCampaign = () => {
       }
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
 
+      trackMetaEvent("Lead", { content_name: "porteurs-de-projet" });
       setSubmitted(true);
       scrollToForm();
     } catch (error) {

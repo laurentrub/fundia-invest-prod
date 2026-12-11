@@ -12,6 +12,7 @@ import { useToast } from "@/hooks/use-toast";
 import { useTranslation } from "react-i18next";
 import { supabase } from "@/integrations/supabase/client";
 import { Link } from "react-router-dom";
+import { trackMetaEvent } from "@/lib/cookieConsent";
 
 const Contact = () => {
   const { t } = useTranslation();
@@ -52,6 +53,8 @@ const Contact = () => {
         });
 
       if (error) throw error;
+
+      trackMetaEvent("Contact", { content_name: "formulaire-contact" });
 
       try {
         await supabase.functions.invoke('send-contact-notification', {

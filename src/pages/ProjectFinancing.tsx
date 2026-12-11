@@ -31,6 +31,7 @@ import {
   ArrowRight,
   ArrowLeft,
 } from "lucide-react";
+import { trackMetaEvent } from "@/lib/cookieConsent";
 
 // La colonne duration attend un nombre de mois : la tranche exacte reste dans project_details
 const PROJECT_DURATION_MONTHS: Record<string, number> = {
@@ -300,6 +301,8 @@ const ProjectFinancing = () => {
         .single();
 
       if (error) throw error;
+
+      trackMetaEvent("Lead", { content_name: "financement-projet" });
 
       // Send application confirmation email
       try {

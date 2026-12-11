@@ -75,3 +75,13 @@ export function loadMetaPixel() {
 export function isMetaPixelLoaded() {
   return pixelLoaded;
 }
+
+/**
+ * Envoie un événement standard au pixel Meta (Lead, Contact…).
+ * Ne fait rien si le visiteur n'a pas accepté les cookies.
+ * Aucune donnée personnelle n'est transmise.
+ */
+export function trackMetaEvent(event: string, params?: Record<string, string | number>) {
+  if (!pixelLoaded) return;
+  window.fbq?.("track", event, params);
+}

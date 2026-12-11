@@ -16,6 +16,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { useToast } from "@/hooks/use-toast";
 import { CheckCircle, ArrowRight, ArrowLeft } from "lucide-react";
 import { z } from "zod";
+import { trackMetaEvent } from "@/lib/cookieConsent";
 
 const textOrNull = (value: string) => value.trim() || null;
 const numberOrNull = (value: string) => (value === "" ? null : Number(value));
@@ -347,6 +348,8 @@ const ApplyPage = () => {
         .single();
 
       if (error) throw error;
+
+      trackMetaEvent("Lead", { content_name: "demande-credit", content_category: application.loanType });
       
       // Send application confirmation email
       if (insertedData) {
