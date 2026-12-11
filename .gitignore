@@ -27,3 +27,6 @@ dist-ssr
 *.sw?
 .vercel
 .env*
+
+# Cache local de la CLI Supabase
+supabase/.temp/
